@@ -1,0 +1,7 @@
+2026-12-23 09:00:01 INFO Starting ETL pipeline
+2026-12-23 09:00:03 INFO Connecting to database
+2026-12-23 09:00:05 INFO Database connected
+2026-12-23 09:00:06 INFO Reading customer dataset
+2026-12-23 09:00:08 ERROR Column 'customer_region' not found
+2026-12-23 09:00:09 ERROR Pipeline execution failed
+2026-12-23 09:00:10 WARNING Pipeline terminated unexpectedly
