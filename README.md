@@ -1,5 +1,13 @@
 # DataSentinel AI — Autonomous Data Engineering Operations
 
+![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-2.14-E92063?logo=pydantic&logoColor=white)
+![Ollama](https://img.shields.io/badge/LLM-Ollama-black?logo=ollama&logoColor=white)
+![Pytest](https://img.shields.io/badge/Tests-Pytest-0A9EDC?logo=pytest&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+[![GitHub Repository](https://img.shields.io/badge/GitHub-DataSentinel--AI-181717?logo=github)](https://github.com/imcoder44/DataSentinel-AI)
+
 **An AI-powered tool for analyzing data pipeline failures, identifying root causes, and generating structured incident reports using locally deployed Large Language Models (LLMs).**
 
 DataSentinel AI is a Python-based prototype designed to simplify data engineering troubleshooting. It reads pipeline logs, uses a locally hosted LLM through Ollama to analyze failures, validates the analysis using Pydantic, and generates structured JSON incident reports.
@@ -155,6 +163,18 @@ ollama pull qwen3.5:4b
 Ensure Ollama is running before executing the application.
 
 ## Usage
+
+
+## Application Demo
+
+### Successful AI-powered incident analysis
+
+![DataSentinel AI Execution](docs/images/datasentinel-execution.webp)
+
+DataSentinel AI successfully analyzed a sample pipeline failure,
+identified a schema mismatch, classified it as HIGH severity,
+and generated a structured JSON incident report.
+
 
 Analyze a pipeline log file:
 
