@@ -211,7 +211,7 @@ Display application version:
 python -m src.datasentinel.main --version
 ```
 
-## Sample Incident Report
+<!-- ## Sample Incident Report
 
 DataSentinel AI generates structured JSON reports containing:
 
@@ -230,7 +230,26 @@ DataSentinel AI generates structured JSON reports containing:
   ],
   "confidence": 0.95
 }
-```
+``` -->
+
+
+## Sample Incident Report
+
+DataSentinel AI generates structured JSON incident reports
+containing incident classification, severity, root cause,
+supporting evidence, remediation recommendations, and
+model-reported confidence.
+
+**Example: Schema Mismatch — HIGH Severity**
+
+- Missing column: `customer_region`
+- Root cause: The pipeline attempted to access a column
+  that does not exist in the source dataset.
+- Recommendations: Validate source schema and update
+  pipeline configuration.
+
+View the complete [sample JSON incident report](docs/examples/sample_incident_report.json).
+
 
 *Illustrative example of the report structure.*
 

@@ -1,0 +1,18 @@
+{
+    "generated_at": "2026-12-30T07:58:43.501440+00:00",
+    "incident": {
+        "error_type": "Schema Mismatch",
+        "severity": "HIGH",
+        "root_cause": "The pipeline attempted to read a column named 'customer_region' from the customer dataset, but this column does not exist in the source data.",
+        "evidence": [
+            "2026-12-23 09:00:08 ERROR Column 'customer_region' not found",
+            "2026-12-23 09:00:09 ERROR Pipeline execution failed"
+        ],
+        "recommendations": [
+            "Verify the schema of the customer dataset to confirm available column names.",
+            "Update the pipeline configuration to use an existing column name or correct the source table reference.",
+            "Implement data validation checks before processing to catch schema mismatches early."
+        ],
+        "confidence": 0.95
+    }
+}
