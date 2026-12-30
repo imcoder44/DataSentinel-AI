@@ -28,18 +28,35 @@ The project uses local AI inference to avoid depending on paid cloud-based LLM A
 
 ## Architecture
 
+
+
+## Architecture
+
 ```mermaid
 flowchart TD
-    A["Pipeline Log File"] --> B["Log Ingestion"]
+    A["Pipeline Log File"] --> B["Log Reader"]
     B --> C["LLM Analyzer"]
+
     C --> D["Ollama Client"]
-    D --> E["Qwen 3.5"]
-    E --> F["AI Analysis Response"]
-    F --> G["Pydantic Validation"]
-    G --> H["Incident Model"]
-    H --> I["JSON Report Generator"]
-    I --> J["Incident Report"]
+    D --> E["Qwen 3.5 4B"]
+    E --> F["AI-Generated Analysis"]
+
+    F --> G["JSON Parsing"]
+    G --> H["Pydantic Validation"]
+    H --> I["Validated Incident Model"]
+
+    I --> J["Report Generator"]
+    J --> K["JSON Incident Report"]
+
+    L["Environment Configuration"] -.-> C
+    L -.-> D
+    L -.-> J
+
+    M["Application Logging"] -.-> B
+    M -.-> C
+    M -.-> J
 ```
+
 
 ## Technology Stack
 
